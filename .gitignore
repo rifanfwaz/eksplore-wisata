@@ -1,0 +1,15 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor (kecuali rekomendasi ekstensi)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Lain-lain
+node_modules/
+*.log
+*.zip

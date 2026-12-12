@@ -1,0 +1,72 @@
+/* Warna & font. Ubah tema aplikasi cukup di file ini.
+   Tema: terang (bawaan), gelap, atau mengikuti sistem (atribut data-tema di <html>). */
+
+:root {
+  --hijau-tua: #1a5c40;      /* tombol utama, ikon aktif */
+  --hijau-kartu: #457c62;    /* kartu hijau di semua layar */
+  --hijau-aksen: #1a5c40;    /* kata "Wisata" pada judul */
+  --biru: #4285f4;           /* radio & tombol mode terpilih */
+  --merah: #e53935;
+  --emas: #f6c343;
+
+  --latar: #ffffff;
+  --latar-luar: #d4ddd7;     /* area di kiri-kanan aplikasi pada layar laptop */
+  --permukaan: #ffffff;
+  --teks: #0e1a14;
+  --teks-redup: #5c6f65;
+  --teks-kartu: #ffffff;
+  --garis: #dfe6e1;
+  --kolom-cari: #d9d9d9;
+
+  --nav-latar: #ffffff;
+  --nav-ikon: #0e1a14;
+  --nav-aktif: #1a5c40;
+  --tombol-putih-teks: #1a5c40;
+
+  --peta-latar: #e8ebe9;
+  --peta-filter: none;
+  --bayangan: 0 2px 6px rgba(0, 0, 0, 0.2);
+
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema='terang']) {
+    --hijau-tua: #2f8a62;
+    --hijau-kartu: #2f6650;
+    --hijau-aksen: #5fd1a0;
+    --latar: #0f1713;
+    --latar-luar: #070c09;
+    --permukaan: #17241d;
+    --teks: #e9f2ec;
+    --teks-redup: #9bb2a4;
+    --garis: #27382d;
+    --kolom-cari: #2a3a31;
+    --nav-latar: #16221b;
+    --nav-ikon: #e9f2ec;
+    --nav-aktif: #5fd1a0;
+    --peta-latar: #1c2420;
+    --peta-filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9);
+    color-scheme: dark;
+  }
+}
+
+:root[data-tema='gelap'] {
+  --hijau-tua: #2f8a62;
+  --hijau-kartu: #2f6650;
+  --hijau-aksen: #5fd1a0;
+  --latar: #0f1713;
+  --latar-luar: #070c09;
+  --permukaan: #17241d;
+  --teks: #e9f2ec;
+  --teks-redup: #9bb2a4;
+  --garis: #27382d;
+  --kolom-cari: #2a3a31;
+  --nav-latar: #16221b;
+  --nav-ikon: #e9f2ec;
+  --nav-aktif: #5fd1a0;
+  --peta-latar: #1c2420;
+  --peta-filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9);
+  color-scheme: dark;
+}

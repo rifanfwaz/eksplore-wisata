@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Eksplore Wisata</title>
+    <meta name="description" content="Aplikasi pemetaan wisata interaktif Kota dan Kabupaten Tasikmalaya." />
+    <meta name="theme-color" content="#1a5c40" />
+
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Terapkan tema tersimpan sebelum halaman tampil, supaya tidak berkedip. -->
+    <script>
+      try {
+        var t = JSON.parse(localStorage.getItem('ew:tema')) || 'terang';
+        if (t === 'terang' || t === 'gelap') document.documentElement.setAttribute('data-tema', t);
+      } catch (e) {}
+    </script>
+
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/screens.css" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <main class="layar" id="layar" tabindex="-1"></main>
+      <nav class="nav" id="nav" aria-label="Menu utama" hidden></nav>
+      <div id="lapisan"></div>
+    </div>
+    <noscript>Aplikasi ini membutuhkan JavaScript.</noscript>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

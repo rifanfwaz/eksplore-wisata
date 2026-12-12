@@ -1,0 +1,605 @@
+/* Komponen yang dipakai di banyak layar: tombol, kartu, kolom cari, radio, popup, peta. */
+
+/* ---------- Tombol ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.btn svg {
+  width: 20px;
+  height: 20px;
+}
+.btn-primer {
+  background: var(--hijau-tua);
+  color: #fff;
+  box-shadow: var(--bayangan);
+}
+.btn-putih {
+  background: #fff;
+  color: var(--tombol-putih-teks);
+  box-shadow: var(--bayangan);
+}
+.btn-kecil {
+  height: 32px;
+  padding: 0 16px;
+  font-size: 13px;
+}
+.btn-teks {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  padding: 8px;
+}
+.btn-bulat {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--hijau-tua);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: var(--bayangan);
+  flex: none;
+}
+.btn-bulat svg {
+  width: 24px;
+  height: 24px;
+}
+.btn-bulat-kecil {
+  width: 36px;
+  height: 36px;
+}
+.btn-bulat-kecil svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ---------- Kartu hijau ---------- */
+
+.kartu {
+  background: var(--hijau-kartu);
+  color: var(--teks-kartu);
+  border-radius: 12px;
+  box-shadow: var(--bayangan);
+}
+
+/* ---------- Judul aplikasi ---------- */
+
+.judul-app {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+.judul-app span {
+  color: var(--hijau-aksen);
+}
+
+/* ---------- Kolom cari ---------- */
+
+.baris-cari {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 16px 12px;
+}
+.kolom-cari {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--kolom-cari);
+  color: var(--teks-redup);
+}
+.kolom-cari svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.kolom-cari input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: none;
+  outline: none;
+  color: var(--teks);
+  font-size: 15px;
+}
+.kolom-cari input::placeholder {
+  color: var(--teks-redup);
+}
+.kolom-cari:focus-within {
+  outline: 3px solid var(--biru);
+}
+
+/* ---------- Radio bulat ---------- */
+
+input[type='radio'] {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.radio {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #8a948e;
+  background: #fff;
+  flex: none;
+  display: grid;
+  place-items: center;
+}
+input:checked + .radio {
+  border-color: var(--hijau-tua);
+  background: var(--hijau-tua);
+  box-shadow: inset 0 0 0 4px #fff;
+}
+input:checked + .radio-biru {
+  border-color: var(--biru);
+  background: var(--biru);
+  box-shadow: none;
+}
+input:focus-visible + .radio {
+  outline: 3px solid var(--biru);
+  outline-offset: 2px;
+}
+/* radio di atas latar hijau: terpilih = bulat hijau tua, tidak terpilih = bulat putih */
+.radio-terbalik {
+  border-color: transparent;
+  background: #fff;
+}
+input:checked + .radio-terbalik {
+  background: #12432e;
+  border-color: #fff;
+  box-shadow: none;
+}
+
+/* ---------- Kartu destinasi (daftar & favorit) ---------- */
+
+.daftar-kartu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 16px 24px;
+}
+.kartu-wisata {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 12px 2px 2px;
+  min-width: 0;
+}
+.kartu-link {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.kartu-foto {
+  width: 62px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  flex: none;
+}
+.kartu-teks {
+  min-width: 0;
+  padding: 4px 0;
+}
+.kartu-teks h3 {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.kartu-baris {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+.kartu-baris svg {
+  width: 12px;
+  height: 12px;
+  flex: none;
+}
+.kartu-baris span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.kartu-panah {
+  font-size: 22px;
+  font-weight: 800;
+  padding: 6px 2px 6px 6px;
+}
+.kartu-hapus {
+  color: #ff4d4d;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+}
+.kartu-hapus svg {
+  width: 22px;
+  height: 22px;
+}
+.kosong {
+  text-align: center;
+  padding: 36px 20px;
+  color: var(--teks-redup);
+}
+.kosong h2 {
+  color: var(--teks);
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+/* ---------- Popup ---------- */
+
+.dialog-latar {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  animation: muncul 0.18s ease;
+}
+@keyframes muncul {
+  from {
+    opacity: 0;
+  }
+}
+.dialog-kartu {
+  width: 100%;
+  max-height: 100%;
+  overflow-y: auto;
+  background: var(--hijau-kartu);
+  color: #fff;
+  border-radius: 14px;
+  padding: 22px 20px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+}
+.dialog-judul {
+  font-size: 16px;
+  font-weight: 800;
+}
+.dialog-isi {
+  font-size: 14px;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+.dialog-ilustrasi svg {
+  margin: 0 auto;
+}
+.dialog-kartu .btn {
+  min-width: 160px;
+}
+.daftar-radio-putih {
+  background: #fff;
+  color: #0e1a14;
+  border-radius: 10px;
+  padding: 4px 12px;
+  text-align: left;
+}
+
+/* ---------- Baris radio dengan ikon pin (Pilih Lokasi, filter daerah) ---------- */
+
+.daftar-radio {
+  background: var(--permukaan);
+  border-radius: 10px;
+  box-shadow: var(--bayangan);
+  border: 1px solid var(--garis);
+  padding: 0 14px;
+}
+.daftar-radio li + li {
+  border-top: 1px solid var(--garis);
+}
+.baris-radio {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  cursor: pointer;
+}
+.radio-pin {
+  color: var(--hijau-tua);
+}
+.radio-pin svg {
+  width: 26px;
+  height: 26px;
+}
+.radio-teks {
+  flex: 1;
+  font-size: 15px;
+}
+.daftar-radio-putih .baris-radio {
+  color: #0e1a14;
+}
+.daftar-radio-putih .radio-pin {
+  color: #1a5c40;
+}
+.kosong-kecil {
+  padding: 14px 0;
+  color: var(--teks-redup);
+  text-align: center;
+}
+
+/* ---------- Toast ---------- */
+
+.toast {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--tinggi-nav) + 16px);
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 90%;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #10261b;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  animation: muncul 0.2s ease;
+}
+.toast button {
+  color: #8fe3bd;
+  font-weight: 800;
+}
+
+/* ---------- Peta ---------- */
+
+.pv {
+  position: relative;
+  overflow: hidden;
+  background: var(--peta-latar);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+.pv.pv-geser {
+  cursor: grabbing;
+}
+.pv.pv-diam {
+  cursor: default;
+}
+.pv-ubin,
+.pv-penanda {
+  position: absolute;
+  inset: 0;
+}
+.pv-ubin {
+  filter: var(--peta-filter);
+}
+.pv-kotak {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 256px;
+  height: 256px;
+  max-width: none;
+  user-select: none;
+  pointer-events: none;
+}
+.pv-penanda {
+  pointer-events: none;
+}
+.pv-item {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  will-change: transform;
+}
+.pv-bisa-klik {
+  pointer-events: auto;
+  cursor: pointer;
+}
+.pv-atribusi {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 1px 6px;
+  font-size: 10px;
+  background: rgba(255, 255, 255, 0.75);
+  color: #333;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* label daerah (Kab.Tasikmalaya, dst.) hanya tampil saat peta diperkecil */
+.label-daerah {
+  display: none;
+}
+.pv-jauh .label-daerah {
+  display: block;
+}
+.label-daerah span {
+  display: block;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+  font-weight: 500;
+  color: #3c3c3c; /* sama dengan nama tempat bawaan peta */
+  white-space: nowrap;
+  text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 0 4px #fff;
+}
+/* titik biru "Lokasi Saya" */
+.penanda-saya {
+  z-index: 3;
+}
+.penanda-saya i {
+  display: block;
+  width: 18px;
+  height: 18px;
+  margin: -9px 0 0 -9px;
+  border-radius: 50%;
+  background: #4285f4;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 0 rgba(66, 133, 244, 0.5), 0 1px 4px rgba(0, 0, 0, 0.4);
+  animation: denyut 2.2s infinite;
+}
+.penanda-saya span {
+  position: absolute;
+  top: 12px;
+  left: 0;
+  transform: translateX(-50%);
+  font-size: 12px;
+  font-weight: 500;
+  color: #3c3c3c;
+  white-space: nowrap;
+  text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 0 4px #fff;
+}
+/* mode gelap: teks label disamakan dengan nama tempat bawaan peta gelap */
+:root[data-tema='gelap'] .label-daerah span,
+:root[data-tema='gelap'] .penanda-saya span {
+  color: #aeaeae;
+  font-weight: 400;
+  text-shadow: 0 0 2px #000, 0 0 3px #000, 0 0 4px #000;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema='terang']) .label-daerah span,
+  :root:not([data-tema='terang']) .penanda-saya span {
+    color: #aeaeae;
+    font-weight: 400;
+    text-shadow: 0 0 2px #000, 0 0 3px #000, 0 0 4px #000;
+  }
+}
+@keyframes denyut {
+  70% {
+    box-shadow: 0 0 0 16px rgba(66, 133, 244, 0), 0 1px 4px rgba(0, 0, 0, 0.4);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(66, 133, 244, 0), 0 1px 4px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* pin destinasi */
+.pin {
+  z-index: 2;
+}
+.pin-aktif {
+  z-index: 4;
+}
+.pin-kepala {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 22px;
+  height: 22px;
+  margin: -31px 0 0 -11px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  background: var(--hijau-tua);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+.pin::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: -10px;
+  border: 6px solid transparent;
+  border-top: 9px solid var(--hijau-tua);
+}
+.pin-nama {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  transform: translateX(-50%);
+  width: 96px;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #0f4a33;
+  text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff, 0 0 5px #fff;
+}
+:root[data-tema='gelap'] .pin-nama {
+  color: #d7f5e6;
+  text-shadow: 0 0 3px #000, 0 0 4px #000;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema='terang']) .pin-nama {
+    color: #d7f5e6;
+    text-shadow: 0 0 3px #000, 0 0 4px #000;
+  }
+}
+.pin-aktif .pin-kepala {
+  border-color: var(--emas);
+  background: var(--emas);
+  width: 28px;
+  height: 28px;
+  margin: -37px 0 0 -14px;
+}
+.pin-aktif::before {
+  border-top-color: var(--emas);
+}
+
+/* peta mini di Pilih Lokasi */
+.anda-disini {
+  z-index: 2;
+}
+.anda-disini .gelembung {
+  position: absolute;
+  left: 0;
+  top: -52px;
+  transform: translateX(-50%);
+  background: var(--hijau-kartu);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.anda-disini .lingkaran {
+  position: absolute;
+  left: -28px;
+  top: -28px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(66, 133, 244, 0.35);
+}
+.anda-disini .titik {
+  position: absolute;
+  left: -9px;
+  top: -9px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #4285f4;
+  border: 3px solid #fff;
+}

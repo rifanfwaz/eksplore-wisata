@@ -1,0 +1,498 @@
+[
+  {
+    "id": "gunung-galunggung",
+    "nama": "Gunung Galunggung",
+    "kategori": "pegunungan",
+    "wilayah": "kabupaten",
+    "kecamatan": "Sukaratu",
+    "deskripsi": "Gunung Galunggung merupakan salah satu destinasi wisata alam unggulan di Kabupaten Tasikmalaya, Jawa Barat, yang terkenal dengan keindahan kawah, pemandangan pegunungan, serta udara sejuk. Tempat ini cocok untuk wisata alam dan rekreasi.",
+    "lat": -7.2467,
+    "lng": 108.0589,
+    "tiketMin": 10000,
+    "tiketMax": 20000,
+    "parkirMotor": 5000,
+    "parkirMobil": 10000,
+    "jamOperasional": "Buka Setiap Hari 08.00 - 17.00 WIB",
+    "fasilitas": "Area parkir, toilet, mushola, warung",
+    "aksesJalan": "Bagus, Aspal (Mobil & Motor)",
+    "biayaMin": 100000,
+    "biayaMax": 300000,
+    "favorit": 1200,
+    "rating": 5,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/gunung-galunggung/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/gunung-galunggung/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/gunung-galunggung/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/gunung-galunggung/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/gunung-galunggung/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": false
+  },
+  {
+    "id": "bukit-panyangrayan",
+    "nama": "Bukit Panyangrayan",
+    "kategori": "pegunungan",
+    "wilayah": "kabupaten",
+    "kecamatan": "Sukaraja",
+    "deskripsi": "Bukit dengan hamparan pemandangan lembah dan perbukitan hijau. Ramai dikunjungi saat pagi untuk melihat matahari terbit dan lautan awan.",
+    "lat": -7.318,
+    "lng": 108.042,
+    "tiketMin": 8000,
+    "tiketMax": 15000,
+    "parkirMotor": 3000,
+    "parkirMobil": 8000,
+    "jamOperasional": "Buka Setiap Hari 06.00 - 18.00 WIB",
+    "fasilitas": "Area parkir, toilet, warung, gazebo",
+    "aksesJalan": "Cukup baik, sebagian jalan berbatu",
+    "biayaMin": 80000,
+    "biayaMax": 200000,
+    "favorit": 900,
+    "rating": 4.5,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/bukit-panyangrayan/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/bukit-panyangrayan/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/bukit-panyangrayan/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/bukit-panyangrayan/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/bukit-panyangrayan/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "gunung-bongkok",
+    "nama": "Gunung Bongkok",
+    "kategori": "pegunungan",
+    "wilayah": "kabupaten",
+    "kecamatan": "Salopa",
+    "deskripsi": "Gunung dengan puncak batu yang khas, jalur pendakian singkat, dan pemandangan luas. Cocok untuk pendaki pemula.",
+    "lat": -7.433,
+    "lng": 108.045,
+    "tiketMin": 5000,
+    "tiketMax": 10000,
+    "parkirMotor": 3000,
+    "parkirMobil": 7000,
+    "jamOperasional": "Buka Setiap Hari 06.00 - 17.00 WIB",
+    "fasilitas": "Area parkir, toilet, warung",
+    "aksesJalan": "Sedang, ada tanjakan di dekat lokasi",
+    "biayaMin": 70000,
+    "biayaMax": 180000,
+    "favorit": 500,
+    "rating": 4.4,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/gunung-bongkok/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/gunung-bongkok/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/gunung-bongkok/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/gunung-bongkok/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/gunung-bongkok/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "bukit-pandawa",
+    "nama": "Bukit Pandawa",
+    "kategori": "pegunungan",
+    "wilayah": "kabupaten",
+    "kecamatan": "Cigalontang",
+    "deskripsi": "Wisata bukit dengan spot foto, area camping, dan pemandangan hamparan sawah berundak di bawahnya.",
+    "lat": -7.284,
+    "lng": 108.152,
+    "tiketMin": 7000,
+    "tiketMax": 12000,
+    "parkirMotor": 3000,
+    "parkirMobil": 8000,
+    "jamOperasional": "Buka Setiap Hari 07.00 - 18.00 WIB",
+    "fasilitas": "Area parkir, toilet, camping ground, warung",
+    "aksesJalan": "Baik, Aspal (Mobil & Motor)",
+    "biayaMin": 80000,
+    "biayaMax": 200000,
+    "favorit": 400,
+    "rating": 4.3,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/bukit-pandawa/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/bukit-pandawa/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/bukit-pandawa/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/bukit-pandawa/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/bukit-pandawa/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "bukit-cisanta",
+    "nama": "Bukit Cisanta",
+    "kategori": "pegunungan",
+    "wilayah": "kabupaten",
+    "kecamatan": "Taraju",
+    "deskripsi": "Bukit hijau dengan udara sejuk dan pemandangan perbukitan. Cocok untuk piknik keluarga dan berfoto.",
+    "lat": -7.372,
+    "lng": 107.956,
+    "tiketMin": 5000,
+    "tiketMax": 10000,
+    "parkirMotor": 3000,
+    "parkirMobil": 6000,
+    "jamOperasional": "Buka Setiap Hari 07.00 - 17.00 WIB",
+    "fasilitas": "Area parkir, toilet, warung",
+    "aksesJalan": "Cukup baik, jalan menanjak",
+    "biayaMin": 70000,
+    "biayaMax": 180000,
+    "favorit": 350,
+    "rating": 4.3,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/bukit-cisanta/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/bukit-cisanta/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/bukit-cisanta/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/bukit-cisanta/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/bukit-cisanta/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "pantai-karang-tawulan",
+    "nama": "Pantai Karang Tawulan",
+    "kategori": "pantai",
+    "wilayah": "kabupaten",
+    "kecamatan": "Cikalong",
+    "deskripsi": "Pantai selatan dengan tebing karang dan hamparan pasir, cocok untuk menikmati ombak dan matahari terbenam. Perairannya berombak besar sehingga tidak dianjurkan untuk berenang.",
+    "lat": -7.728,
+    "lng": 107.999,
+    "tiketMin": 7500,
+    "tiketMax": 7500,
+    "parkirMotor": 5000,
+    "parkirMobil": 10000,
+    "jamOperasional": "Buka 24 jam",
+    "fasilitas": "Area parkir luas, toilet, musala, gazebo, area camping, warung",
+    "aksesJalan": "Cukup baik, aspal sampai area pantai",
+    "biayaMin": 150000,
+    "biayaMax": 400000,
+    "favorit": 850,
+    "rating": 4.4,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/pantai-karang-tawulan/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/pantai-karang-tawulan/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/pantai-karang-tawulan/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/pantai-karang-tawulan/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/pantai-karang-tawulan/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "pantai-cipatujah",
+    "nama": "Pantai Cipatujah",
+    "kategori": "pantai",
+    "wilayah": "kabupaten",
+    "kecamatan": "Cipatujah",
+    "deskripsi": "Pantai di pesisir selatan Tasikmalaya dengan pasir hitam dan ombak yang besar. Ramai dikunjungi saat akhir pekan dan libur panjang.",
+    "lat": -7.748,
+    "lng": 108.029,
+    "tiketMin": 5000,
+    "tiketMax": 5000,
+    "parkirMotor": 5000,
+    "parkirMobil": 10000,
+    "jamOperasional": "Buka 24 jam",
+    "fasilitas": "Area parkir, toilet, musala, warung",
+    "aksesJalan": "Baik, jalan aspal",
+    "biayaMin": 150000,
+    "biayaMax": 350000,
+    "favorit": 780,
+    "rating": 4.3,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/pantai-cipatujah/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/pantai-cipatujah/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/pantai-cipatujah/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/pantai-cipatujah/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/pantai-cipatujah/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "pantai-sindangkerta",
+    "nama": "Pantai Sindangkerta",
+    "kategori": "pantai",
+    "wilayah": "kabupaten",
+    "kecamatan": "Cipatujah",
+    "deskripsi": "Pantai tenang di Desa Sindangkerta dengan gazebo dan area bermain, cocok untuk bersantai bersama keluarga.",
+    "lat": -7.739,
+    "lng": 108.003,
+    "tiketMin": 5000,
+    "tiketMax": 5000,
+    "parkirMotor": 5000,
+    "parkirMobil": 10000,
+    "jamOperasional": "Buka 24 jam",
+    "fasilitas": "Gazebo, arena bermain, toilet, taman",
+    "aksesJalan": "Cukup baik, aspal sebagian rusak",
+    "biayaMin": 150000,
+    "biayaMax": 350000,
+    "favorit": 520,
+    "rating": 4.2,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/pantai-sindangkerta/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/pantai-sindangkerta/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/pantai-sindangkerta/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/pantai-sindangkerta/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/pantai-sindangkerta/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "curug-ciparay",
+    "nama": "Curug Ciparay",
+    "kategori": "air-terjun",
+    "wilayah": "kabupaten",
+    "kecamatan": "Cigalontang",
+    "deskripsi": "Air terjun di kawasan perbukitan Cigalontang dengan jalur jalan kaki sekitar 200-300 meter dari area parkir.",
+    "lat": -7.34,
+    "lng": 108.1,
+    "tiketMin": 10000,
+    "tiketMax": 10000,
+    "parkirMotor": 3000,
+    "parkirMobil": 8000,
+    "jamOperasional": "Buka setiap hari",
+    "fasilitas": "Area parkir, toilet, musala, gazebo, warung",
+    "aksesJalan": "Cukup baik, jalan dibeton sampai dekat lokasi",
+    "biayaMin": 80000,
+    "biayaMax": 200000,
+    "favorit": 640,
+    "rating": 4.5,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/curug-ciparay/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/curug-ciparay/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/curug-ciparay/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/curug-ciparay/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/curug-ciparay/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "curug-dengdeng",
+    "nama": "Curug Dengdeng",
+    "kategori": "air-terjun",
+    "wilayah": "kabupaten",
+    "kecamatan": "Cikatomas",
+    "deskripsi": "Air terjun alami di kawasan selatan Tasikmalaya dengan suasana asri dan jalur trekking yang menantang.",
+    "lat": -7.56,
+    "lng": 108.1,
+    "tiketMin": 5000,
+    "tiketMax": 10000,
+    "parkirMotor": 3000,
+    "parkirMobil": 8000,
+    "jamOperasional": "Buka setiap hari",
+    "fasilitas": "Area parkir, warung lokal",
+    "aksesJalan": "Cukup sulit, sebagian jalan berbatu",
+    "biayaMin": 100000,
+    "biayaMax": 250000,
+    "favorit": 430,
+    "rating": 4.4,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/curug-dengdeng/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/curug-dengdeng/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/curug-dengdeng/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/curug-dengdeng/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/curug-dengdeng/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "curug-arjuna",
+    "nama": "Curug Arjuna",
+    "kategori": "air-terjun",
+    "wilayah": "kabupaten",
+    "kecamatan": "Cigalontang",
+    "deskripsi": "Air terjun di kawasan wisata alam Cigalontang yang sejuk, cocok untuk berfoto dan bermain air.",
+    "lat": -7.325,
+    "lng": 108.105,
+    "tiketMin": 10000,
+    "tiketMax": 20000,
+    "parkirMotor": 3000,
+    "parkirMobil": 8000,
+    "jamOperasional": "Buka setiap hari",
+    "fasilitas": "Area parkir, toilet, warung",
+    "aksesJalan": "Cukup baik",
+    "biayaMin": 80000,
+    "biayaMax": 200000,
+    "favorit": 360,
+    "rating": 4.3,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/curug-arjuna/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/curug-arjuna/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/curug-arjuna/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/curug-arjuna/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/curug-arjuna/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "ampera-waterpark",
+    "nama": "Ampera Waterpark",
+    "kategori": "kolam",
+    "wilayah": "kabupaten",
+    "kecamatan": "Ciawi",
+    "deskripsi": "Taman air keluarga dengan kolam air hangat, seluncur, dan kolam arus. Tiket lebih mahal saat libur panjang.",
+    "lat": -7.254,
+    "lng": 108.144,
+    "tiketMin": 40000,
+    "tiketMax": 50000,
+    "parkirMotor": 3000,
+    "parkirMobil": 5000,
+    "jamOperasional": "Buka setiap hari 08.00 - 16.00 WIB",
+    "fasilitas": "Kamar bilas, kolam air hangat, seluncur, kolam arus",
+    "aksesJalan": "Baik, jalan raya Sumedang-Cibeureum",
+    "biayaMin": 80000,
+    "biayaMax": 200000,
+    "favorit": 720,
+    "rating": 4.4,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/ampera-waterpark/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/ampera-waterpark/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/ampera-waterpark/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/ampera-waterpark/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/ampera-waterpark/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "bukit-kacapi",
+    "nama": "Bukit Kacapi",
+    "kategori": "kolam",
+    "wilayah": "kabupaten",
+    "kecamatan": "Cigalontang",
+    "deskripsi": "Wisata perbukitan di kebun teh dengan kolam renang, saung, dan gazebo dengan pemandangan sejuk.",
+    "lat": -7.33,
+    "lng": 108.14,
+    "tiketMin": 7000,
+    "tiketMax": 7000,
+    "parkirMotor": 3000,
+    "parkirMobil": 8000,
+    "jamOperasional": "Sabtu - Kamis 08.00 - 17.00 WIB (Jumat tutup)",
+    "fasilitas": "Area parkir, musala, rumah makan, saung, gazebo, kolam renang",
+    "aksesJalan": "Cukup baik",
+    "biayaMin": 70000,
+    "biayaMax": 180000,
+    "favorit": 410,
+    "rating": 4.3,
+    "foto": {
+      "thumb": "assets/images/destinasi/kabupaten/bukit-kacapi/thumb.jpg",
+      "hero": "assets/images/destinasi/kabupaten/bukit-kacapi/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kabupaten/bukit-kacapi/galeri-1.jpg",
+        "assets/images/destinasi/kabupaten/bukit-kacapi/galeri-2.jpg",
+        "assets/images/destinasi/kabupaten/bukit-kacapi/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "teejay-waterpark",
+    "nama": "Teejay Waterpark",
+    "kategori": "kolam",
+    "wilayah": "kota",
+    "kecamatan": "Cihideung",
+    "deskripsi": "Taman air terbesar di Kota Tasikmalaya dengan tiga kolam besar di lahan sekitar 2,8 hektare.",
+    "lat": -7.321,
+    "lng": 108.219,
+    "tiketMin": 30000,
+    "tiketMax": 40000,
+    "parkirMotor": 3000,
+    "parkirMobil": 5000,
+    "jamOperasional": "Senin - Sabtu 09.00 - 18.00 WIB, Minggu 08.00 - 18.00 WIB",
+    "fasilitas": "Tiga kolam besar, area parkir, toilet, kantin",
+    "aksesJalan": "Baik, di tengah kota",
+    "biayaMin": 60000,
+    "biayaMax": 150000,
+    "favorit": 900,
+    "rating": 4.4,
+    "foto": {
+      "thumb": "assets/images/destinasi/kota/teejay-waterpark/thumb.jpg",
+      "hero": "assets/images/destinasi/kota/teejay-waterpark/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kota/teejay-waterpark/galeri-1.jpg",
+        "assets/images/destinasi/kota/teejay-waterpark/galeri-2.jpg",
+        "assets/images/destinasi/kota/teejay-waterpark/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "waterboom-maarif-garden",
+    "nama": "Waterboom Ma'arif Garden",
+    "kategori": "kolam",
+    "wilayah": "kota",
+    "kecamatan": "Bungursari",
+    "deskripsi": "Waterboom keluarga dengan kolam renang, flying fox, dan kolam terapi ikan.",
+    "lat": -7.32,
+    "lng": 108.265,
+    "tiketMin": 15000,
+    "tiketMax": 25000,
+    "parkirMotor": 3000,
+    "parkirMobil": 5000,
+    "jamOperasional": "Buka setiap hari",
+    "fasilitas": "Toilet, musala, tempat makan, area parkir, kolam renang, flying fox, kolam terapi ikan",
+    "aksesJalan": "Baik, aspal",
+    "biayaMin": 40000,
+    "biayaMax": 120000,
+    "favorit": 560,
+    "rating": 4.2,
+    "foto": {
+      "thumb": "assets/images/destinasi/kota/waterboom-maarif-garden/thumb.jpg",
+      "hero": "assets/images/destinasi/kota/waterboom-maarif-garden/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kota/waterboom-maarif-garden/galeri-1.jpg",
+        "assets/images/destinasi/kota/waterboom-maarif-garden/galeri-2.jpg",
+        "assets/images/destinasi/kota/waterboom-maarif-garden/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  },
+  {
+    "id": "karang-resik",
+    "nama": "Taman Wisata Karang Resik",
+    "kategori": "kolam",
+    "wilayah": "kota",
+    "kecamatan": "Cipedes",
+    "deskripsi": "Taman wisata keluarga di Jalan Moh. Hatta dengan wahana flying fox dan kolam renang.",
+    "lat": -7.33,
+    "lng": 108.21,
+    "tiketMin": 15000,
+    "tiketMax": 20000,
+    "parkirMotor": 3000,
+    "parkirMobil": 5000,
+    "jamOperasional": "Buka setiap hari",
+    "fasilitas": "Area parkir, toilet, flying fox, kolam renang",
+    "aksesJalan": "Baik, di tengah kota",
+    "biayaMin": 40000,
+    "biayaMax": 100000,
+    "favorit": 380,
+    "rating": 4.1,
+    "foto": {
+      "thumb": "assets/images/destinasi/kota/karang-resik/thumb.jpg",
+      "hero": "assets/images/destinasi/kota/karang-resik/hero.jpg",
+      "galeri": [
+        "assets/images/destinasi/kota/karang-resik/galeri-1.jpg",
+        "assets/images/destinasi/kota/karang-resik/galeri-2.jpg",
+        "assets/images/destinasi/kota/karang-resik/galeri-3.jpg"
+      ]
+    },
+    "dataContoh": true
+  }
+]

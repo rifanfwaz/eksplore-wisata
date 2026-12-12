@@ -1,0 +1,16 @@
+{
+  "name": "Eksplore Wisata",
+  "short_name": "Eksplore Wisata",
+  "description": "Aplikasi pemetaan wisata interaktif Kota dan Kabupaten Tasikmalaya.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1a5c40",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
