@@ -297,6 +297,15 @@ input:checked + .radio-terbalik {
   gap: 14px;
   width: 100%;
 }
+.dialog-baris {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+.dialog-kartu .dialog-baris .btn {
+  min-width: 0;
+  flex: 1;
+}
 .dialog-ilustrasi svg {
   margin: 0 auto;
 }
@@ -403,6 +412,8 @@ input:checked + .radio-terbalik {
 }
 .pv-ubin {
   filter: var(--peta-filter);
+  contain: strict;
+  transform: translateZ(0); /* dikerjakan GPU */
 }
 .pv-kotak {
   position: absolute;
@@ -416,6 +427,7 @@ input:checked + .radio-terbalik {
 }
 .pv-penanda {
   pointer-events: none;
+  transform-origin: 0 0;
 }
 .pv-item {
   position: absolute;
@@ -468,8 +480,17 @@ input:checked + .radio-terbalik {
   border-radius: 50%;
   background: #4285f4;
   border: 3px solid #fff;
-  box-shadow: 0 0 0 0 rgba(66, 133, 244, 0.5), 0 1px 4px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  position: relative;
+}
+.penanda-saya i::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  background: rgba(66, 133, 244, 0.45);
   animation: denyut 2.2s infinite;
+  z-index: -1;
 }
 .penanda-saya span {
   position: absolute;
@@ -498,11 +519,14 @@ input:checked + .radio-terbalik {
   }
 }
 @keyframes denyut {
-  70% {
-    box-shadow: 0 0 0 16px rgba(66, 133, 244, 0), 0 1px 4px rgba(0, 0, 0, 0.4);
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
   }
+  70%,
   100% {
-    box-shadow: 0 0 0 0 rgba(66, 133, 244, 0), 0 1px 4px rgba(0, 0, 0, 0.4);
+    transform: scale(2.6);
+    opacity: 0;
   }
 }
 

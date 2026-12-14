@@ -10,6 +10,13 @@ import { WILAYAH } from '../config.js';
 import { esc } from '../utils/format.js';
 import { tunda } from '../utils/dom.js';
 
+// Ikon tempat sampah di dalam lingkaran putih (sesuai desain).
+const ILUSTRASI_HAPUS = `<svg viewBox="0 0 80 80" width="80" height="80" aria-hidden="true" focusable="false">
+  <circle cx="40" cy="40" r="36" fill="none" stroke="#fff" stroke-width="5"/>
+  <path fill="#fff" d="M32 20h16l2 4h10v5H20v-5h10zM24 33h32l-2.5 27a3 3 0 0 1-3 2.7h-21a3 3 0 0 1-3-2.7z"/>
+  <path fill="#3f7a5e" d="M31 38h3v19h-3zm7.5 0h3v19h-3zm7.5 0h3v19h-3z"/>
+</svg>`;
+
 export default function layarFavorit(akar) {
   let kata = '';
 
@@ -55,9 +62,25 @@ export default function layarFavorit(akar) {
     if (!tombol) return;
     const id = tombol.dataset.hapus;
     const nama = state.destinasi.find((d) => d.id === id)?.nama ?? 'Tempat';
-    toggleFavorit(id);
-    gambar();
-    tampilkanToast(`${nama} dihapus`, { aksi: () => { toggleFavorit(id); gambar(); } });
+    bukaDialog({
+      judul: 'Hapus Destinasi?',
+      ilustrasi: ILUSTRASI_HAPUS,
+      tombol: null,
+      isi: `<p>Apakah Anda yakin ingin menghapus destinasi ini dari daftar favorit?</p>
+        <div class="dialog-baris">
+          <button class="btn btn-putih" data-batal>Batal</button>
+          <button class="btn btn-putih" data-yakin>Hapus</button>
+        </div>`,
+      saatDibuka: (kotak, tutup) => {
+        kotak.querySelector('[data-batal]').addEventListener('click', tutup);
+        kotak.querySelector('[data-yakin]').addEventListener('click', () => {
+          toggleFavorit(id);
+          gambar();
+          tutup();
+          tampilkanToast(`${nama} dihapus dari favorit`);
+        });
+      },
+    });
   });
 
   akar.querySelector('#filter').addEventListener('click', () => {

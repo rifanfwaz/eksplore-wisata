@@ -1,7 +1,7 @@
 // Service worker: menyimpan file aplikasi agar bisa dibuka lagi tanpa internet.
 // Naikkan VERSI setiap kali file aplikasi berubah supaya cache lama diganti.
 
-const VERSI = 'ew-v1.0.0';
+const VERSI = 'ew-v1.0.2';
 const CADANGAN = [
   './',
   'index.html',

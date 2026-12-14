@@ -66,6 +66,15 @@ export class PetaView {
 
   /* ---------- Menggambar ---------- */
 
+  /** Buang ubin zoom lama begitu semua ubin yang terlihat sudah selesai dimuat. */
+  _bersihkanLama() {
+    if (this._bersih) return;
+    this._bersih = requestAnimationFrame(() => {
+      this._bersih = 0;
+      this.render();
+    });
+  }
+
   render() {
     const { z, cx, cy, lebar, tinggi } = this;
     const n = 2 ** z;
@@ -75,10 +84,12 @@ export class PetaView {
     const x1 = Math.floor((cx + lebar / 2) / UBIN);
     const y0 = Math.max(0, Math.floor(atas / UBIN));
     const y1 = Math.min(n - 1, Math.floor((cy + tinggi / 2) / UBIN));
+    const MARGIN = 1; // muat satu lapis ubin di luar layar supaya tepi tidak kosong saat digeser
 
     const dipakai = new Set();
-    for (let y = y0; y <= y1; y++) {
-      for (let x = x0; x <= x1; x++) {
+    let terlihatSiap = true;
+    for (let y = Math.max(0, y0 - MARGIN); y <= Math.min(n - 1, y1 + MARGIN); y++) {
+      for (let x = x0 - MARGIN; x <= x1 + MARGIN; x++) {
         const kunci = `${z}/${x}/${y}`;
         dipakai.add(kunci);
         let img = this.ubin.get(kunci);
@@ -88,16 +99,36 @@ export class PetaView {
           img.alt = '';
           img.draggable = false;
           img.decoding = 'async';
-          img.onerror = () => (img.style.visibility = 'hidden');
+          img._z = z;
+          img._x = x;
+          img._y = y;
+          img.onload = () => {
+            img._siap = true;
+            this._bersihkanLama();
+          };
+          img.onerror = () => {
+            img._siap = true;
+            img.style.visibility = 'hidden';
+            this._bersihkanLama();
+          };
           img.src = PETA.tileUrl.replace('{z}', z).replace('{x}', ((x % n) + n) % n).replace('{y}', y);
           this.lapUbin.appendChild(img);
           this.ubin.set(kunci, img);
         }
         img.style.transform = `translate(${Math.round(x * UBIN - kiri)}px,${Math.round(y * UBIN - atas)}px)`;
+        const terlihat = x >= x0 && x <= x1 && y >= y0 && y <= y1;
+        if (terlihat && !img._siap) terlihatSiap = false;
       }
     }
+    this._lihatSiap = () => terlihatSiap;
+
+    // Ubin dari zoom lain tetap tampil (diskalakan) sampai ubin baru selesai dimuat, jadi tidak ada layar kosong.
     for (const [kunci, img] of this.ubin) {
-      if (!dipakai.has(kunci)) {
+      if (dipakai.has(kunci)) continue;
+      if (img._z !== z && !terlihatSiap) {
+        const s = 2 ** (z - img._z);
+        img.style.transform = `translate(${img._x * UBIN * s - kiri}px,${img._y * UBIN * s - atas}px) scale(${s})`;
+      } else {
         img.remove();
         this.ubin.delete(kunci);
       }
@@ -204,8 +235,7 @@ export class PetaView {
     const c = keDunia(p.lat, p.lng, z);
     this.cx = c.x;
     this.cy = c.y;
-    this.lapUbin.replaceChildren();
-    this.ubin.clear();
+    // ubin zoom lama sengaja dibiarkan; render() menskalakannya sampai ubin baru selesai dimuat
   }
 
   /* ---------- Interaksi ---------- */
@@ -261,8 +291,14 @@ export class PetaView {
         this.gerak += 10;
       }
       jari.set(e.pointerId, baru);
-      this.render();
-      this.saatGeser?.(this.getPandangan());
+      // gambar ulang paling banyak sekali per frame supaya geseran mulus
+      if (!this._rafGeser) {
+        this._rafGeser = requestAnimationFrame(() => {
+          this._rafGeser = 0;
+          this.render();
+          this.saatGeser?.(this.getPandangan());
+        });
+      }
     };
 
     this._naik = (e) => {

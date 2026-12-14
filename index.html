@@ -13,7 +13,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
 
     <!-- Terapkan tema tersimpan sebelum halaman tampil, supaya tidak berkedip. -->
     <script>
@@ -35,6 +36,9 @@
       <div id="lapisan"></div>
     </div>
     <noscript>Aplikasi ini membutuhkan JavaScript.</noscript>
+    <link rel="modulepreload" href="js/state.js" />
+    <link rel="modulepreload" href="js/router.js" />
+    <link rel="modulepreload" href="js/screens/map.js" />
     <script type="module" src="js/main.js"></script>
   </body>
 </html>
